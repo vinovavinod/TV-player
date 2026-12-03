@@ -1,0 +1,8 @@
+{
+  "name": "Meridian TV",
+  "description": "Watch live global television channels from iptv-org with real-time HLS streaming, AirPlay, Chromecast, interactive channel guide, and custom playlist management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
